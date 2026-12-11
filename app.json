@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Sentence Hive",
+    "slug": "sentence-hive",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#130D33",
+    "ios": { "supportsTablet": false },
+    "android": {}
+  }
+}
